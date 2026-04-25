@@ -10,7 +10,6 @@ import { products } from "../../src/data/Products";
 import { Product } from "../../src/types/Product";
 import ProductCard from "../../src/components/ProductCard";
 import styles from "../../src/styles/HomeStyle";
-import { useProduct } from "../../src/context/ProductContext";
 
 export default function Home() {
   const router = useRouter();
